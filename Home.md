@@ -1,1 +1,1 @@
-See [Here](https://github.com/GRP-17/feedback-frontend/wiki) for the frontend Wiki.
+See [here](https://github.com/GRP-17/feedback-frontend/wiki) for the frontend Wiki.
